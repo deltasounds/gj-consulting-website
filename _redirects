@@ -1,0 +1,3 @@
+# Impact Venture Lab draft page, served from the impact-venture-lab Netlify site.
+/impactventurelab    https://impact-venture-lab.netlify.app/impactventurelab/  200
+/impactventurelab/*  https://impact-venture-lab.netlify.app/impactventurelab/:splat  200
